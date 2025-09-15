@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>qml;cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>qrc;rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Translation Files">
+      <UniqueIdentifier>{639EADAA-A684-42e4-A9AD-28FC9BCB8F7C}</UniqueIdentifier>
+      <Extensions>ts</Extensions>
+    </Filter>
+    <Filter Include="Header Files\MainWindow">
+      <UniqueIdentifier>{da3cd694-c2aa-447c-a468-518c860fe936}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\MainWindow">
+      <UniqueIdentifier>{81cfe6d0-8ecc-4e34-80fe-b8f3b390985d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\RawDataWindow">
+      <UniqueIdentifier>{5ba05031-98bc-4ed9-a882-3454046afdf2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\RawDataWindow">
+      <UniqueIdentifier>{00228a25-b5d2-436f-89c4-67cdb2081500}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\SerialManager">
+      <UniqueIdentifier>{27badeea-d7fb-4c26-8a8b-8e4fb1a2ef5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\SerialManager">
+      <UniqueIdentifier>{60706043-4271-446d-aab1-d810e43ae787}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\CsvLogger">
+      <UniqueIdentifier>{7cebc3a1-ea47-4ec2-85bf-80a197c568a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CsvLogger">
+      <UniqueIdentifier>{212a863b-9b25-41b4-85fe-33391dc42b65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\CurrentMonitor">
+      <UniqueIdentifier>{cb3a185f-954c-4a30-ab0f-dd699ae9782e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CurrentMonitor">
+      <UniqueIdentifier>{a75e2a61-14bb-4ef2-a4de-f9479f3ef061}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="main.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Definition.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainWindow\ComPort_MainWindow.cpp">
+      <Filter>Source Files\MainWindow</Filter>
+    </ClCompile>
+    <ClCompile Include="MainWindow\Current_MainWindow.cpp">
+      <Filter>Source Files\MainWindow</Filter>
+    </ClCompile>
+    <ClCompile Include="MainWindow\MainWindow.cpp">
+      <Filter>Source Files\MainWindow</Filter>
+    </ClCompile>
+    <ClCompile Include="MainWindow\Parameters_MainWindow.cpp">
+      <Filter>Source Files\MainWindow</Filter>
+    </ClCompile>
+    <ClCompile Include="MainWindow\RawData_MainWindow.cpp">
+      <Filter>Source Files\MainWindow</Filter>
+    </ClCompile>
+    <ClCompile Include="MainWindow\CsvLogger_MainWindow.cpp">
+      <Filter>Source Files\MainWindow</Filter>
+    </ClCompile>
+    <ClCompile Include="RawDataWindow\RawDataWindow.cpp">
+      <Filter>Source Files\RawDataWindow</Filter>
+    </ClCompile>
+    <ClCompile Include="SerialManager\SerialManager.cpp">
+      <Filter>Source Files\SerialManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CsvLogger\CsvLogger.cpp">
+      <Filter>Source Files\CsvLogger</Filter>
+    </ClCompile>
+    <ClCompile Include="CurrentMonitor\CurrentMonitor.cpp">
+      <Filter>Source Files\CurrentMonitor</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="MainWindow\MainWindow.h">
+      <Filter>Header Files\MainWindow</Filter>
+    </QtMoc>
+    <QtMoc Include="RawDataWindow\RawDataWindow.h">
+      <Filter>Header Files\RawDataWindow</Filter>
+    </QtMoc>
+    <QtMoc Include="CsvLogger\CsvLogger.h">
+      <Filter>Header Files\CsvLogger</Filter>
+    </QtMoc>
+    <QtMoc Include="CurrentMonitor\CurrentMonitor.h">
+      <Filter>Header Files\CurrentMonitor</Filter>
+    </QtMoc>
+    <QtMoc Include="SerialManager\SerialManager.h">
+      <Filter>Header Files\SerialManager</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="Resource.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="CurrentMonitor.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="icon.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
